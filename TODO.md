@@ -1,0 +1,11 @@
+- [ ] Create Maven backend project skeleton (Spring Boot + Hibernate)
+- [ ] Add Restaurant entity with required fields in package com.klef.fsad.exam
+- [ ] Add Hibernate/JPA configuration (application.properties) + enable JPA/Hibernate
+- [ ] Implement REST controller/service to perform:
+  - [ ] Insert records using persistent objects
+  - [ ] HQL update using named parameters (update name + status by id)
+- [ ] Add a ClientDemo class that opens Hibernate session and performs the same demo operations
+- [ ] Add simple frontend HTML/JS that calls REST endpoints and shows results
+- [ ] Provide pom.xml dependencies, run instructions
+- [ ] Verify build/run commands (mvn test/package, then run Spring Boot)
+
